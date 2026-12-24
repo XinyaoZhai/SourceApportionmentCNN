@@ -48,3 +48,4 @@ Place the preprocessed NetCDF (`.nc`) datasets into the `./Input` directory foll
 - `prediction_summary_202603.csv` (or `check_summary_202603.csv`): Status summary for all processed species and source groups.
 - `{EMISSION}/{TARGET_VAR}/fold_01..10/predictions_{TARGET_VAR}_20260301_0313_UTC.nc`: Per-fold hourly predictions in NetCDF format.
 - `{EMISSION}/{TARGET_VAR}/predictions_{TARGET_VAR}_cv10_mean_20260301_0313_UTC.nc`: Equal-weight 10-fold ensemble mean predictions in NetCDF format.
+> **Note:** Due to GitHub file size limits, only a representative single-fold output (`train_output/fold_01`, excluding large `.nc` files) and the 10-split summary tables are included in this repository as examples. Running `train.py` reproduces all 10 folds (`fold_01`–`fold_10`), which are required for full 10-fold ensemble inference with `predict.py`.
